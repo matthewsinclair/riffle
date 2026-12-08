@@ -14,3 +14,11 @@ project:
 
 # The devbin this project expects. Enforced by: devbin doctor
 devbin_version: "^0.1.0"
+
+# The CI workflow and its GitHub repository, for bin/devbin ci and ci-state
+# (devbin#I811bd27). `bin/devbin ci --ref <ref>` starts the workflow by
+# workflow_dispatch. release is not enabled here, so no cut reads this block.
+release:
+  repo: matthewsinclair/riffle
+  ci:
+    workflow: ci.yml
