@@ -1,0 +1,16 @@
+{
+  "id": "01M9QHYGE6FNGKN7TN2XD3S1V3",
+  "ts": "2026-12-13T11:17:29.158Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "81f07d77-9414-4804-92d9-ff8f98b8d0f9",
+  "op": "wb.edit",
+  "subject": {
+    "type": "node",
+    "id": "gc"
+  },
+  "payload": {
+    "kind": "hold",
+    "seq": 1,
+    "text": "Push of main: held until hv gives the word to push. Unpushed: 53e3a2d (mix.lock, hv's deps order of 2026-12-13) and the board commits after it."
+  }
+}

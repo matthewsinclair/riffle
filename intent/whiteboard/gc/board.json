@@ -26,9 +26,10 @@
       "node": "gc",
       "kind": "hold",
       "seq": 1,
-      "text": "Push of 53e3a2d (mix.lock, hv's deps order of 2026-12-13): held until hv gives the word to push main. main is one commit ahead of upstream and local.",
+      "text": "Push of main: held until hv gives the word to push. Unpushed: 53e3a2d (mix.lock, hv's deps order of 2026-12-13) and the board commits after it.",
       "state": "live",
-      "recorded_at": "2026-12-13T11:17:13.790Z"
+      "recorded_at": "2026-12-13T11:17:13.790Z",
+      "edited_at": "2026-12-13T11:17:29.158Z"
     }
   ],
   "sent": [],
