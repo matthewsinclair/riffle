@@ -1,0 +1,15 @@
+{
+  "id": "01M9QHY1DYKP94SGAAENT4FGHB",
+  "ts": "2026-12-13T11:17:13.790Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "81f07d77-9414-4804-92d9-ff8f98b8d0f9",
+  "op": "wb.add",
+  "subject": {
+    "type": "node",
+    "id": "gc"
+  },
+  "payload": {
+    "kind": "hold",
+    "text": "Push of 53e3a2d (mix.lock, hv's deps order of 2026-12-13): held until hv gives the word to push main. main is one commit ahead of upstream and local."
+  }
+}

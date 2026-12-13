@@ -1,0 +1,15 @@
+{
+  "id": "01M9QHCQHG0Y67T0S8P05RFZ5W",
+  "ts": "2026-12-13T11:07:46.608Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "81f07d77-9414-4804-92d9-ff8f98b8d0f9",
+  "op": "wb.add",
+  "subject": {
+    "type": "node",
+    "id": "gc"
+  },
+  "payload": {
+    "kind": "doing",
+    "text": "hv deps order (Desk relay 2026-12-13): mix deps.update --all done, 7 lock entries moved, none held yet. Next: compile, suite, credo and format in heavy slot 01M9QHAVMNPD9MZBZP15WR472W, then commit mix.lock and report to the Desk. No push."
+  }
+}

@@ -33,7 +33,7 @@ _(none)_
 
 ## Decisions
 
-_(none)_
+- (2026-12-13) hv, by Desk relay to riffle-gc (hv's words in the Desk window, by 09:08Z): "We could do with going thru every Elixir project here: [Finder list of ~/Devel/prj] and the first of all running a 'mix update.deps' in them and then ensuring that they all compile and their tests run." The Desk's order for Riffle, in the Desk's words: mix deps.update --all; compile with warnings as errors, then the full test suite, in a heavy slot; commit the lock with its proof; report to the Desk. A push needs hv's word.
 
 ---
 

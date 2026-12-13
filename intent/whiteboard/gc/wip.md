@@ -2,9 +2,9 @@
 node: gc
 name: Generalist Claude
 role: generalist
-session_id: none
-heartbeat_at: 2026-11-11 17:55Z
-status: paused
+session_id: 5e42375b-f2e3-404b-b6b2-0473fb4b0a5c
+heartbeat_at: 2026-12-13 11:03Z
+status: active
 focus: ""
 claims: []
 ---
@@ -21,7 +21,7 @@ _(none)_
 
 ## Holds
 
-_(none)_
+- Push of 53e3a2d (mix.lock, hv's deps order of 2026-12-13): held until hv gives the word to push main. main is one commit ahead of upstream and local.
 
 ## Watch-outs
 
