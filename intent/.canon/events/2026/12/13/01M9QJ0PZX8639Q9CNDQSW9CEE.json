@@ -1,0 +1,15 @@
+{
+  "id": "01M9QJ0PZX8639Q9CNDQSW9CEE",
+  "ts": "2026-12-13T11:18:41.405Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "81f07d77-9414-4804-92d9-ff8f98b8d0f9",
+  "op": "wb.decide",
+  "subject": {
+    "type": "node",
+    "id": "hv"
+  },
+  "payload": {
+    "kind": "decision",
+    "text": "(2026-12-13) hv, in riffle-gc's window, hv's words: \"yes, push it\". Scope: push main to upstream and local, with 53e3a2d (mix.lock, hv's deps order of 2026-12-13) and the board commits after it."
+  }
+}

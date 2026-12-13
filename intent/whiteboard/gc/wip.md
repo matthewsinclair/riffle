@@ -21,7 +21,7 @@ _(none)_
 
 ## Holds
 
-- Push of main: held until hv gives the word to push. Unpushed: 53e3a2d (mix.lock, hv's deps order of 2026-12-13) and the board commits after it. (edited)
+_(none)_
 
 ## Watch-outs
 
