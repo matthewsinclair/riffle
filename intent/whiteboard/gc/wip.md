@@ -3,8 +3,8 @@ node: gc
 name: Generalist Claude
 role: generalist
 session_id: 5e42375b-f2e3-404b-b6b2-0473fb4b0a5c
-heartbeat_at: 2026-12-13 11:03Z
-status: active
+heartbeat_at: 2026-12-13 11:25Z
+status: paused
 focus: ""
 claims: []
 ---

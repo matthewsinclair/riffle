@@ -1,0 +1,15 @@
+{
+  "id": "01M9QJ8B8320SF6XC3YDWQERZ0",
+  "ts": "2026-12-13T11:22:51.524Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "81f07d77-9414-4804-92d9-ff8f98b8d0f9",
+  "op": "wb.decide",
+  "subject": {
+    "type": "node",
+    "id": "hv"
+  },
+  "payload": {
+    "kind": "decision",
+    "text": "(2026-12-13) hv, by Desk relay to riffle-gc (hv's words in the Desk window, 11:21:34Z): \"yes, move the pins and fold and exit them all\". The Desk's order for Riffle: finish any running slot, then fold (records, wip, restart), commit locally, and send FOLDED with the sha. A push needs hv's word. Riffle has no pin to move: it has no .tool-versions, and arca_cli is on v0.5.0, its newest tag."
+  }
+}

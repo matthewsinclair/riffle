@@ -35,6 +35,7 @@ _(none)_
 
 - (2026-12-13) hv, by Desk relay to riffle-gc (hv's words in the Desk window, by 09:08Z): "We could do with going thru every Elixir project here: [Finder list of ~/Devel/prj] and the first of all running a 'mix update.deps' in them and then ensuring that they all compile and their tests run." The Desk's order for Riffle, in the Desk's words: mix deps.update --all; compile with warnings as errors, then the full test suite, in a heavy slot; commit the lock with its proof; report to the Desk. A push needs hv's word.
 - (2026-12-13) hv, in riffle-gc's window, hv's words: "yes, push it". Scope: push main to upstream and local, with 53e3a2d (mix.lock, hv's deps order of 2026-12-13) and the board commits after it.
+- (2026-12-13) hv, by Desk relay to riffle-gc (hv's words in the Desk window, 11:21:34Z): "yes, move the pins and fold and exit them all". The Desk's order for Riffle: finish any running slot, then fold (records, wip, restart), commit locally, and send FOLDED with the sha. A push needs hv's word. Riffle has no pin to move: it has no .tool-versions, and arca_cli is on v0.5.0, its newest tag.
 
 ---
 
